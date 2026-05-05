@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "types": ["webpack/module"],
+    "allowImportingTsExtensions": true,
+    "noEmit": true,
+    "target": "ESNext", // Версия выходного JavaScript
+    "module": "NodeNext", // Система модулей
+    "strict": true, // Включить все строгие проверки
+    "outDir": "./dist", // Папка для скомпилированных файлов
+    "rootDir": "./src", // Папка с исходниками
+    "esModuleInterop": true, // Совместимость с CommonJS
+    "skipLibCheck": true // Пропуск проверки типов сторонних библиотек
+  },
+  "include": ["src/**/*.ts"], // Что компилировать
+  "exclude": ["node_modules"] // Что игнорировать
+}
